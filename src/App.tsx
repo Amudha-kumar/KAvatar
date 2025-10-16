@@ -3,6 +3,7 @@ import Signup from './pages/Signup';
 import Signin from './pages/Signin';
 import AvatarLibrary from './pages/AvatarLibrary';
 import KnowledgeBase from './pages/KnowledgeBase';
+import PlanPricing from './pages/PlanPricing';
 
 function App() {
   return (
@@ -13,6 +14,7 @@ function App() {
           <Route path="/signin" element={<Signin />} />
           <Route path="/library" element={<AvatarLibrary/>}/>
           <Route path="/knowledgebase"element={<KnowledgeBase/>}/>
+          <Route path="/planpricing"element={<PlanPricing/>}/>
         </Routes>
       </BrowserRouter>
     </div>
